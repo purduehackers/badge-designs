@@ -1,0 +1,21 @@
+{
+  "cms": {
+    "id": "166",
+    "slug": "6.15"
+  },
+  "author": {
+    "id": "189178186226073602",
+    "username": "melancholyseabiscuit"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "contributors": [
+    {
+      "id": "426166511187656714",
+      "username": "lycheetart",
+      "role": "vector"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "cms": {
+    "id": "160",
+    "slug": "6.13"
+  },
+  "author": {
+    "id": "189178186226073602",
+    "username": "melancholyseabiscuit"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "contributors": [
+    {
+      "id": "697976807605010432",
+      "username": "cynthia_clementine",
+      "role": "vector"
+    },
+    {
+      "id": "320032424958361600",
+      "username": "firefoxofficial",
+      "role": "stamp"
+    }
+  ]
+}

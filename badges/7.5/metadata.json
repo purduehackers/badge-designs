@@ -1,0 +1,21 @@
+{
+  "cms": {
+    "id": "216",
+    "slug": "7.5"
+  },
+  "author": {
+    "id": "571452203458625536",
+    "username": "endgaming4707"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "contributors": [
+    {
+      "id": "320032424958361600",
+      "username": "firefoxofficial",
+      "role": "revision"
+    }
+  ]
+}
