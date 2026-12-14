@@ -10,7 +10,7 @@ In metadata.json, cms identifies the event, author identifies the badge designer
 
 109 of the 112 events have a material match. Each entry in `materials` gives a descriptive `id` and its `source`. A `record` identifies a material in the workshop log or a maker’s account. A `photo` indicates an estimate of color and finish. A `cutting-sheet` entry describes the chosen layout and may differ from what was cut. Names describe appearances, not supplier SKUs.
 
-Each additional material represents another finish from the same event. Optional `artwork` ties a finish to a specific file and `thicknessMm` gives known sheet thickness. Stamps are separate. An empty array means the material is unknown or the design has `status` set to `uncut`. For 7.6, the finished piece appears blue despite the red cutting filenames.
+Each additional material represents another finish from the same event. Optional `artwork` ties a finish to a specific file and `thicknessMm` gives known sheet thickness. The optional `invertedEngraving` flag reverses the front artwork in previews when the workshop inverted the design before cutting. Stamps are separate. An empty array means the material is unknown or the design has `status` set to `uncut`. For 7.6, the finished piece appears blue despite the red cutting filenames.
 
 ## Collection
 

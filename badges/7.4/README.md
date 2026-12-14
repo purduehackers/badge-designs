@@ -2,7 +2,7 @@
 
 ## Material preview
 
-Recorded material.
+The production run inverted the engraving relative to the recovered SVG. Both previews show that change.
 
 <img src="finish-0.webp" height="186" alt="Transparent light blue">
 
