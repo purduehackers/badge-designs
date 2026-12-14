@@ -2,10 +2,12 @@
 
 ## Badge
 
-![Badge](badge-preview.png)
+![Preview](badge-preview.png)
 
-[Download](badge.svg?raw=true)
+[Download SVG](badge.svg?raw=true)
 
-## Stamp
+## Badge inverted
 
-Not available.
+![Preview](variants/badge-inverted-preview.png)
+
+[Download SVG](variants/badge-inverted.svg?raw=true)

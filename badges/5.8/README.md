@@ -1,13 +1,19 @@
 # Hack Night 5.8
 
-## Badge
+## Cutting sheet
 
-![Badge cutting sheet](cutting-sheet-preview.png)
+![Preview](cutting-sheet-preview.png)
 
-[Download](cutting-sheet.svg?raw=true)
+[Download SVG](cutting-sheet.svg?raw=true)
 
 ## Stamp
 
-![Stamp](stamp-preview.png)
+![Preview](stamp-preview.png)
 
-[Download](stamp.svg?raw=true)
+[Download SVG](stamp.svg?raw=true)
+
+## Cutting sheet 2
+
+![Preview](variants/cutting-sheet-2-preview.png)
+
+[Download SVG](variants/cutting-sheet-2.svg?raw=true)
