@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "37",
+    "slug": "5.6"
+  },
+  "author": {
+    "id": "697976807605010432",
+    "username": "cynthia_clementine"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "fluorescent-yellow",
+      "source": "record"
+    }
+  ]
+}

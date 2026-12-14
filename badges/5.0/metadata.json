@@ -1,0 +1,21 @@
+{
+  "cms": {
+    "id": "51",
+    "slug": "5.0"
+  },
+  "author": {
+    "id": "89849998585376768",
+    "username": "hewillyeah"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "designerName": "Matthew",
+  "materials": [
+    {
+      "id": "fluorescent-green",
+      "source": "record"
+    }
+  ]
+}

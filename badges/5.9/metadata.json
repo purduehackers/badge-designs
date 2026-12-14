@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "33",
+    "slug": "5.9"
+  },
+  "author": {
+    "id": "262055523896131584",
+    "username": "imthesquid"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "metal",
+      "source": "record"
+    }
+  ]
+}

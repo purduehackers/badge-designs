@@ -1,0 +1,24 @@
+{
+  "cms": {
+    "id": "125",
+    "slug": "1.1"
+  },
+  "author": {
+    "id": null,
+    "username": null
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "wood",
+      "source": "photo"
+    },
+    {
+      "id": "opaque-black",
+      "source": "photo"
+    }
+  ]
+}

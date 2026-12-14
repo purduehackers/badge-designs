@@ -4,11 +4,18 @@
     "slug": "7.7"
   },
   "author": {
-    "id": "636701123620634653",
-    "username": "chryzm1111"
+    "id": "657388011109220363",
+    "username": "studiomaverick"
   },
   "reviewer": {
     "id": "636701123620634653",
     "username": "chryzm1111"
-  }
+  },
+  "materials": [
+    {
+      "id": "transparent-red",
+      "source": "cutting-sheet",
+      "thicknessMm": 3.175
+    }
+  ]
 }

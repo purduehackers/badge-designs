@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "35",
+    "slug": "5.8"
+  },
+  "author": {
+    "id": "243542119715700737",
+    "username": "xendergo"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "fluorescent-blue",
+      "source": "record"
+    }
+  ]
+}

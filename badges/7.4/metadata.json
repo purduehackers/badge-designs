@@ -1,0 +1,25 @@
+{
+  "cms": {
+    "id": "215",
+    "slug": "7.4"
+  },
+  "author": {
+    "id": "573664761858752513",
+    "username": "autowattage"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "transparent-light-blue",
+      "source": "record"
+    },
+    {
+      "id": "transparent-amber",
+      "source": "record"
+    }
+  ],
+  "invertedEngraving": true
+}

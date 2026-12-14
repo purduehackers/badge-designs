@@ -4,11 +4,18 @@
     "slug": "7.9"
   },
   "author": {
-    "id": "636701123620634653",
-    "username": "chryzm1111"
+    "id": "320032424958361600",
+    "username": "firefoxofficial"
   },
   "reviewer": {
     "id": null,
     "username": null
-  }
+  },
+  "materials": [
+    {
+      "id": "transparent-teal",
+      "source": "cutting-sheet",
+      "thicknessMm": 3.175
+    }
+  ]
 }

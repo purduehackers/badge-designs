@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "16",
+    "slug": "5.15"
+  },
+  "author": {
+    "id": "408835264148930560",
+    "username": "kiwiri"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "mirror-gold",
+      "source": "record"
+    }
+  ]
+}

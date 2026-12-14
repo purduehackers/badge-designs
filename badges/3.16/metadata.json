@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "78",
+    "slug": "3.16"
+  },
+  "author": {
+    "id": "313385355049041921",
+    "username": "fizzyapple12"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "opaque-black",
+      "source": "photo"
+    }
+  ]
+}

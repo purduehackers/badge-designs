@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "143",
+    "slug": "3.9"
+  },
+  "author": {
+    "id": null,
+    "username": null
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "opaque-baby-blue",
+      "source": "photo"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "136",
+    "slug": "3.11"
+  },
+  "author": {
+    "id": null,
+    "username": null
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "mirror-magenta",
+      "source": "photo"
+    }
+  ]
+}

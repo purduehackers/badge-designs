@@ -1,0 +1,27 @@
+# Hack Night 3.11
+
+## Material preview
+
+Estimated from photos.
+
+<img src="finish-0.webp" height="186" alt="Magenta mirror">
+
+Magenta mirror
+
+## Badge
+
+![Badge variant](variants/badge-1-preview.png)
+
+[Download](variants/badge-1.svg?raw=true)
+
+![Badge variant](variants/badge-2-preview.png)
+
+[Download](variants/badge-2.svg?raw=true)
+
+![Badge variant](variants/badge-3-preview.png)
+
+[Download](variants/badge-3.svg?raw=true)
+
+## Stamp
+
+Not available.

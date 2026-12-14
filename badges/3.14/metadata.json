@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "106",
+    "slug": "3.14"
+  },
+  "author": {
+    "id": "559045506039414784",
+    "username": "stopwatchtt"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "transparent-gold",
+      "source": "record"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "10",
+    "slug": "5.16"
+  },
+  "author": {
+    "id": "559045506039414784",
+    "username": "stopwatchtt"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "pearlescent-pink",
+      "source": "record"
+    }
+  ]
+}

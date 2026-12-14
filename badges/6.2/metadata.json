@@ -1,0 +1,36 @@
+{
+  "cms": {
+    "id": "149",
+    "slug": "6.2"
+  },
+  "author": {
+    "id": "382708021408825344",
+    "username": "trev3d"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "transparent-teal",
+      "source": "photo"
+    },
+    {
+      "id": "purple",
+      "source": "photo"
+    },
+    {
+      "id": "transparent-green",
+      "source": "photo"
+    },
+    {
+      "id": "transparent-orange",
+      "source": "photo"
+    },
+    {
+      "id": "transparent-red",
+      "source": "photo"
+    }
+  ]
+}

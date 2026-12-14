@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "74",
+    "slug": "5.25"
+  },
+  "author": {
+    "id": "426166511187656714",
+    "username": "lycheetart"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "mirror-two-sided",
+      "source": "record"
+    }
+  ]
+}

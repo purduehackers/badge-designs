@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "43",
+    "slug": "5.11"
+  },
+  "author": {
+    "id": "582355527598604290",
+    "username": "toaster_drips"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "mirror-orange",
+      "source": "record"
+    }
+  ]
+}

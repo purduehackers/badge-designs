@@ -1,0 +1,27 @@
+{
+  "cms": {
+    "id": "57",
+    "slug": "4.4"
+  },
+  "author": {
+    "id": null,
+    "username": null
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "contributors": [
+    {
+      "id": "449770956957679618",
+      "username": "jia000",
+      "role": "stamp"
+    }
+  ],
+  "materials": [
+    {
+      "id": "opaque-gray",
+      "source": "photo"
+    }
+  ]
+}

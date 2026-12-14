@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "207",
+    "slug": "6.23"
+  },
+  "author": {
+    "id": "320032424958361600",
+    "username": "firefoxofficial"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "transparent-amber",
+      "source": "record"
+    }
+  ]
+}

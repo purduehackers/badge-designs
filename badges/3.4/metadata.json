@@ -1,0 +1,20 @@
+{
+  "cms": {
+    "id": "41",
+    "slug": "3.4"
+  },
+  "author": {
+    "id": "604424598624403466",
+    "username": "szean"
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "translucent-red",
+      "source": "record"
+    }
+  ]
+}

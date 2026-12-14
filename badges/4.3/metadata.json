@@ -1,0 +1,26 @@
+{
+  "cms": {
+    "id": "27",
+    "slug": "4.3"
+  },
+  "author": {
+    "id": null,
+    "username": null
+  },
+  "reviewer": {
+    "id": null,
+    "username": null
+  },
+  "materials": [
+    {
+      "id": "transparent-dark-blue",
+      "source": "photo",
+      "artwork": "variants/badge-1.svg"
+    },
+    {
+      "id": "transparent-red",
+      "source": "photo",
+      "artwork": "variants/badge-2.svg"
+    }
+  ]
+}
