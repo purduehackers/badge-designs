@@ -1,5 +1,13 @@
 # Hack Night 3.11
 
+## Material preview
+
+Estimated from photos.
+
+<img src="finish-0.webp" height="186" alt="Magenta mirror">
+
+Magenta mirror
+
 ## Badge
 
 ![Badge variant](variants/badge-1-preview.png)

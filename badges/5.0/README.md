@@ -2,6 +2,14 @@
 
 Badge designed by Matthew (@hewillyeah).
 
+## Material preview
+
+Recorded material.
+
+<img src="finish-0.webp" height="186" alt="Fluorescent green">
+
+Fluorescent green
+
 ## Badge
 
 ![Badge](badge-preview.png)

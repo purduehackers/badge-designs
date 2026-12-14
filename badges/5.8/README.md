@@ -1,5 +1,13 @@
 # Hack Night 5.8
 
+## Material preview
+
+Recorded material.
+
+<img src="finish-0.webp" height="186" alt="Fluorescent blue">
+
+Fluorescent blue
+
 ## Cutting sheet
 
 ![Preview](cutting-sheet-preview.png)

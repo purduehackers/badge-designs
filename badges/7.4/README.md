@@ -1,5 +1,17 @@
 # Hack Night 7.4
 
+## Material preview
+
+Recorded material.
+
+<img src="finish-0.webp" height="186" alt="Transparent light blue">
+
+Transparent light blue
+
+<img src="finish-1.webp" height="186" alt="Transparent amber">
+
+Transparent amber
+
 ## Badge
 
 ![Badge](badge-preview.png)

@@ -1,5 +1,13 @@
 # Hack Night 4.5
 
+## Material preview
+
+Estimated from photos.
+
+<img src="finish-0.webp" height="186" alt="Pink mirror">
+
+Pink mirror
+
 ## Badge
 
 ![Badge variant](variants/badge-1-preview.png)

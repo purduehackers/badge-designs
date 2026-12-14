@@ -1,5 +1,13 @@
 # Hack Night 3.8
 
+## Material preview
+
+Estimated from photos.
+
+<img src="finish-0.webp" height="186" alt="Opaque black">
+
+Opaque black
+
 ## Badge
 
 ![Preview](badge-preview.png)

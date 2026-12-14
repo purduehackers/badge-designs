@@ -1,5 +1,13 @@
 # Hack Night 5.15
 
+## Material preview
+
+Recorded material.
+
+<img src="finish-0.webp" height="186" alt="Gold mirror">
+
+Gold mirror
+
 ## Badge
 
 ![Badge variant](variants/badge-1-preview.png)

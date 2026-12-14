@@ -1,5 +1,13 @@
 # Hack Night 5.21
 
+## Material preview
+
+Recorded material.
+
+<img src="finish-0.webp" height="186" alt="Green mirror">
+
+Green mirror
+
 ## Badge
 
 ![Badge](badge-preview.png)

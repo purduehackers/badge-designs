@@ -1,5 +1,13 @@
 # Hack Night 1.0
 
+## Material preview
+
+Estimated from photos.
+
+<img src="finish-0.webp" height="186" alt="Wood">
+
+Wood
+
 ## Badge
 
 ![Badge](badge-preview.png)

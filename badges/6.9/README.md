@@ -1,5 +1,13 @@
 # Hack Night 6.9
 
+## Material preview
+
+Recorded material.
+
+<img src="finish-0.webp" height="186" alt="Transparent pink">
+
+Transparent pink
+
 ## Badge
 
 ![Badge](badge-preview.png)

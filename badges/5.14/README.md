@@ -1,5 +1,13 @@
 # Hack Night 5.14
 
+## Material preview
+
+Recorded material.
+
+<img src="finish-0.webp" height="186" alt="Opaque teal">
+
+Opaque teal
+
 ## Badge
 
 ![Badge cutting sheet](cutting-sheet-preview.png)

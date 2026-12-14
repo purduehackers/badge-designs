@@ -1,5 +1,13 @@
 # Hack Night 2.4
 
+## Material preview
+
+Estimated from photos.
+
+<img src="finish-0.webp" height="186" alt="Transparent dark red">
+
+Transparent dark red
+
 ## Badge
 
 ![Badge variant](variants/badge-1-preview.png)

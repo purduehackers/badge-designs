@@ -1,5 +1,13 @@
 # Hack Night 3.6
 
+## Material preview
+
+Estimated from photos.
+
+<img src="finish-0.webp" height="186" alt="Violet">
+
+Violet
+
 ## Badge
 
 ![Badge variant](variants/badge-1-preview.png)
