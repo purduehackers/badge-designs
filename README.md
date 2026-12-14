@@ -1,10 +1,10 @@
 # Badge designs
 
-112 Hack Night and Hack Lite events · 93 individual badge SVGs · 73 stamp SVGs · 76 named badge credits.
+112 Hack Night and Hack Lite events · 93 individual badge SVGs · 73 stamp SVGs · 77 named badge credits.
 
 Each folder contains the artwork recovered for one CMS event. The catalog includes alternate faces, variants, multi-badge layouts and previews. Original colors, printed labels and historical file errors are preserved. Only releases with manufacturing files should be used for production. The 0.0 test batch is excluded.
 
-In metadata.json, cms identifies the event, author identifies the badge designer and reviewer records a human approval. Unknown fields stay null. An unresolved credit means the available accounts conflict. Optional contributors identify work on a specific part of a design. designerName preserves a credit without a verified Discord account. A preview or uncut status describes the available artwork.
+In metadata.json, cms identifies the event, author identifies the badge designer and reviewer records a human approval. Unknown fields stay null. Optional contributors identify work on a specific part of a design. designerName records a designer’s name when available, including credits without a verified Discord account. A preview or uncut status describes the available artwork.
 
 ## Collection
 
@@ -53,7 +53,7 @@ In metadata.json, cms identifies the event, author identifies the badge designer
 | [4.6](badges/4.6/) | [SVG](badges/4.6/badge.svg) | [SVG](badges/4.6/stamp.svg) | — |
 | [4.7](badges/4.7/) | [SVG](badges/4.7/badge.svg) | [SVG](badges/4.7/stamp.svg) | — |
 | [4.7.1](badges/4.7.1/) | [SVG](badges/4.7.1/badge.svg) | [SVG](badges/4.7.1/stamp.svg) | imthesquid |
-| [5.0](badges/5.0/) | [SVG](badges/5.0/badge.svg) | [SVG](badges/5.0/stamp.svg) | — |
+| [5.0](badges/5.0/) | [SVG](badges/5.0/badge.svg) | [SVG](badges/5.0/stamp.svg) | Matthew (@hewillyeah) |
 | [5.1](badges/5.1/) | [SVG](badges/5.1/badge.svg) | [SVG](badges/5.1/stamp.svg) | — |
 | [5.2](badges/5.2/) | [SVG](badges/5.2/badge.svg) | [SVG](badges/5.2/stamp.svg) | kiwiri |
 | [5.3](badges/5.3/) | Variants | [SVG](badges/5.3/stamp.svg) | szean |

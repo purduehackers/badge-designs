@@ -1,5 +1,7 @@
 # Hack Night 5.0
 
+Badge designed by Matthew (@hewillyeah).
+
 ## Badge
 
 ![Badge](badge-preview.png)
