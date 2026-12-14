@@ -22,5 +22,12 @@
       "username": "firefoxofficial",
       "role": "stamp"
     }
+  ],
+  "materials": [
+    {
+      "id": "mirror-silver",
+      "source": "record",
+      "thicknessMm": 1.5875
+    }
   ]
 }

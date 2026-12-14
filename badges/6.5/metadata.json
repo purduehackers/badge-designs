@@ -17,5 +17,11 @@
       "username": "jc4156",
       "role": "designer"
     }
+  ],
+  "materials": [
+    {
+      "id": "pearlescent-violet",
+      "source": "record"
+    }
   ]
 }

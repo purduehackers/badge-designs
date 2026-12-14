@@ -10,5 +10,11 @@
   "reviewer": {
     "id": "320032424958361600",
     "username": "firefoxofficial"
-  }
+  },
+  "materials": [
+    {
+      "id": "glitter-black",
+      "source": "photo"
+    }
+  ]
 }

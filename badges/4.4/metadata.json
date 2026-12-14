@@ -17,5 +17,11 @@
       "username": "jia000",
       "role": "stamp"
     }
+  ],
+  "materials": [
+    {
+      "id": "opaque-gray",
+      "source": "photo"
+    }
   ]
 }

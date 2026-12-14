@@ -10,5 +10,15 @@
   "reviewer": {
     "id": null,
     "username": null
-  }
+  },
+  "materials": [
+    {
+      "id": "transparent-red",
+      "source": "record"
+    },
+    {
+      "id": "transparent-black",
+      "source": "record"
+    }
+  ]
 }

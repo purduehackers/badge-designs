@@ -10,5 +10,11 @@
   "reviewer": {
     "id": "636701123620634653",
     "username": "chryzm1111"
-  }
+  },
+  "materials": [
+    {
+      "id": "glitter-blue",
+      "source": "photo"
+    }
+  ]
 }

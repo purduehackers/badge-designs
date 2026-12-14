@@ -10,5 +10,27 @@
   "reviewer": {
     "id": null,
     "username": null
-  }
+  },
+  "materials": [
+    {
+      "id": "transparent-teal",
+      "source": "photo"
+    },
+    {
+      "id": "purple",
+      "source": "photo"
+    },
+    {
+      "id": "transparent-green",
+      "source": "photo"
+    },
+    {
+      "id": "transparent-orange",
+      "source": "photo"
+    },
+    {
+      "id": "transparent-red",
+      "source": "photo"
+    }
+  ]
 }

@@ -11,5 +11,11 @@
     "id": null,
     "username": null
   },
-  "designerName": "Matthew"
+  "designerName": "Matthew",
+  "materials": [
+    {
+      "id": "fluorescent-green",
+      "source": "record"
+    }
+  ]
 }

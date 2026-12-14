@@ -10,5 +10,12 @@
   "reviewer": {
     "id": null,
     "username": null
-  }
+  },
+  "materials": [
+    {
+      "id": "transparent-teal",
+      "source": "cutting-sheet",
+      "thicknessMm": 3.175
+    }
+  ]
 }

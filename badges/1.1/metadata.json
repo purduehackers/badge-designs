@@ -10,5 +10,15 @@
   "reviewer": {
     "id": null,
     "username": null
-  }
+  },
+  "materials": [
+    {
+      "id": "wood",
+      "source": "photo"
+    },
+    {
+      "id": "opaque-black",
+      "source": "photo"
+    }
+  ]
 }

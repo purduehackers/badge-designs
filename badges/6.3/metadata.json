@@ -10,5 +10,11 @@
   "reviewer": {
     "id": "697976807605010432",
     "username": "cynthia_clementine"
-  }
+  },
+  "materials": [
+    {
+      "id": "fluorescent-blue",
+      "source": "record"
+    }
+  ]
 }

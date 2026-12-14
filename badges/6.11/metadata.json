@@ -11,5 +11,11 @@
     "id": null,
     "username": null
   },
-  "status": "preview"
+  "status": "preview",
+  "materials": [
+    {
+      "id": "mint-green",
+      "source": "record"
+    }
+  ]
 }

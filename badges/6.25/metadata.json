@@ -10,5 +10,11 @@
   "reviewer": {
     "id": null,
     "username": null
-  }
+  },
+  "materials": [
+    {
+      "id": "light-green",
+      "source": "photo"
+    }
+  ]
 }

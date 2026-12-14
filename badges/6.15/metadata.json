@@ -17,5 +17,11 @@
       "username": "lycheetart",
       "role": "vector"
     }
+  ],
+  "materials": [
+    {
+      "id": "opaque-brown",
+      "source": "record"
+    }
   ]
 }

@@ -11,5 +11,11 @@
     "id": null,
     "username": null
   },
-  "designerName": "Wyatt"
+  "designerName": "Wyatt",
+  "materials": [
+    {
+      "id": "pastel-tea-green",
+      "source": "record"
+    }
+  ]
 }
